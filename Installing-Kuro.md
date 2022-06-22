@@ -20,7 +20,7 @@ sudo snap install kuro-desktop --edge
 ```
 ### AUR
 
-Kuro can be found in [AUR](https://aur.archlinux.org/packages/kuro-appimage) (Thanks to @Reverier-Xu).
+Kuro can be found in [AUR](https://aur.archlinux.org/packages/kuro-appimage) (Thanks to [Reverier-Xu](https://github.com/Reverier-Xu)).
 To install Kuro, you can run
 
 ```
