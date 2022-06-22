@@ -19,6 +19,7 @@
 - [[Microsoft To Do Settings]]
 
 ## Contributing
+- [[Contributing Guidelines]]
 - [[Features and Bugs]]
 - [[Setting up for development]]
 - [[Building]]
