@@ -5,7 +5,6 @@
 ## Set Up
 - [[Installing Kuro]]
 
-
 ## Keyboard Shortcuts
 - [[Keyboard Shortcuts]] 
 - [[Custom Shortcuts]]
@@ -20,6 +19,7 @@
 
 ## Contributing
 - [[Contributing Guidelines]]
+- [[Community]]
 - [[Features and Bugs]]
 - [[Setting up for development]]
 - [[Building]]
