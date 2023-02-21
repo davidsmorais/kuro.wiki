@@ -11,7 +11,7 @@
 
 ## Themes
 - [[Changing Themes]]
-- [[Custom Themes]] 🔜 
+- [[Custom Themes 🎨]]
 
 ## Settings
 - [[Kuro Settings]]
