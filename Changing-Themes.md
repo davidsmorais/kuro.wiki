@@ -16,4 +16,4 @@ As of Kuro 9, you can use your own color palette with Kuro. By enabling the Cust
 ```
 
 ## Theme Gallery
-You can find Kuro themes in our [[Custom Themes]] page.
+You can find Kuro themes in our [[Custom Themes 🎨]] page.
