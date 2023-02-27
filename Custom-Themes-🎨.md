@@ -144,4 +144,78 @@ With Kuro 9, you cam use your own color palette with Kuro. To do so, simply open
 ```
 
 ## Light Themes 🤍
-# 🚧
+### Sepia
+![image](https://user-images.githubusercontent.com/22729436/221584059-410c6915-db28-43d5-b62d-0c8f4c55d765.png)
+
+```js
+    "theme": {
+        "bgPrimary": "#E5D79B",
+        "bgPrimaryTransparent": "#E5D79B33",
+        "bgSecondary": "#F0E8C5",
+        "bgTertiary": "#D7CEAB",
+        "bgHover": "#E9DEB0",
+        "bgHoverSecondary": "#E7DFB7",
+        "bgHoverTertiary": "#ECDA92",
+        "bgActive": "#ECDA92",
+        "bgActiveSecondary": "#D9C67A",
+        "bgActiveTertiary": "#DCD09B",
+        "bgSeparator": "#B9B08F",
+        "bgBorder": "#ECDA92",
+        "bgScrollbar": "#A19F9D",
+        "fontColorPrimary": "#333333",
+        "fontColorSecondary": "#000000",
+        "fontColorTertiary": "#797775",
+        "fontColorWarning": "#A80000",
+        "fontColorBrand": "#5aaf90",
+        "fontColorDisable": "#A19F9D",
+        "bgBrand": "#5aaf90",
+        "bgBrandHover": "#089985",
+        "bgBrandHoverSecondary": "#39786f",
+        "bgBrandSecondary": "#52a79b",
+        "bgBrandDisable": "#303f40",
+        "red": "#C43E1C",
+        "blue": "#185ABD",
+        "skyblue": "#18bdbd",
+        "purple": "#7719AA",
+        "green": "#31752F"
+    }
+```
+### Leaf
+![image](https://user-images.githubusercontent.com/22729436/221583246-eb2076d8-7062-47fa-a969-51f51251ada7.png)
+
+```js
+    "theme": {
+        "bgPrimary": "hsl(120deg 50% 78%)",
+        "bgPrimaryTransparent": "hsl(120deg 50% 78% / 50%)",
+        "bgSecondary": "#b7d5b7",
+        "bgTertiary": "hsl(120deg 40% 78%)",
+        "bgHover": "hsl(120deg 55% 78%)",
+        "bgHoverSecondary": "hsl(120deg 30% 78%)",
+        "bgHoverTertiary": "#hsl(120deg 44% 78%)",
+        "bgActive": "hsl(120deg 90% 85%)",
+        "bgActiveSecondary": "hsl(120deg 66% 85%)",
+        "bgActiveTertiary": "hsl(120deg 80% 85%)",
+        "bgSeparator": "hsl(120deg 50% 25%)",
+        "bgBorder": "hsl(120deg 50% 35%)",
+        "bgScrollbar": "hsl(120deg 50% 60%)",
+        "fontColorPrimary": "#263626",
+        "fontColorSecondary": "#536e53",
+        "fontColorTertiary": "#4a4a4a",
+        "fontColorWarning": "#A80000",
+        "fontColorBrand": "#5aaf90",
+        "fontColorDisable": "#7a8f86",
+        "bgBrand": "#5aaf90",
+        "bgBrandHover": "#089985",
+        "bgBrandHoverSecondary": "#39786f",
+        "bgBrandSecondary": "#52a79b",
+        "bgBrandDisable": "#303f40",
+        "red": "#c55e6c",
+        "blue": "#4f74b3",
+        "skyblue": "#165f6a",
+        "purple": "#42166a",
+        "green": "#578525/-/*"
+    }
+```
+
+### Contributing 
+# :construction: 
